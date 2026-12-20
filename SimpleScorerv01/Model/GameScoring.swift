@@ -104,6 +104,87 @@ enum Coinche {
     }
 }
 
+// MARK: - Belote
+// 162 card points per deal (dix de der included), 252 for a capot, no contract
+
+struct BeloteDeal {
+    
+    enum Outcome {
+        case made, down, tie
+    }
+    
+    var takerTeam = 0
+    // Card points of the taking team, the defense has the rest of the 162
+    var takerPoints = 0
+    // Team winning all the tricks
+    var capotTeam: Int?
+    // Team holding belote-rebelote : +20, kept even when the deal is lost
+    var beloteTeam: Int?
+    // Points of the ties before this deal, for its winner
+    var pending = 0
+    
+    var defenseTeam: Int { 1 - takerTeam }
+    
+    // What each team made, belote included, before comparing them
+    private func made(by team: Int) -> Int {
+        let belote = beloteTeam == team ? Belote.bonus : 0
+        if let capotTeam = capotTeam {
+            return (capotTeam == team ? Belote.capot : 0) + belote
+        }
+        return (team == takerTeam ? takerPoints : Belote.cardPoints - takerPoints) + belote
+    }
+    
+    // The taker has to make more than the defense
+    var outcome: Outcome {
+        let taker = made(by: takerTeam), defense = made(by: defenseTeam)
+        return taker == defense ? .tie : taker > defense ? .made : .down
+    }
+    
+    // Points scored by team 0 and team 1
+    func teamScores() -> [Int] {
+        var taker = made(by: takerTeam)
+        var defense = made(by: defenseTeam)
+        
+        switch outcome {
+        case .made:
+            taker += pending
+        case .tie:
+            // The defense scores its points, those of the taker wait for the next deal
+            taker = 0
+        case .down:
+            // All the card points to the defense, the belote stays with its holder
+            taker = beloteTeam == takerTeam ? Belote.bonus : 0
+            defense = (capotTeam == nil ? Belote.cardPoints : Belote.capot)
+                + (beloteTeam == defenseTeam ? Belote.bonus : 0) + pending
+        }
+        return takerTeam == 0 ? [taker, defense] : [defense, taker]
+    }
+}
+
+enum Belote {
+    static let cardPoints = 162
+    static let capot = 252
+    static let bonus = 20
+    static let target = 1000
+    
+    // A tie is 81 each, 91 with a belote, and only the defense scores : no other deal gives 81 or 91 against 0.
+    // Found from the scores alone, so it follows the corrections, the saved games and the devices watching
+    static func tiedPoints(of round: [Int]) -> Int? {
+        guard round.contains(0), let points = round.max(), points == 81 || points == 91 else { return nil }
+        return points
+    }
+    
+    // Points waiting for the winner of the next deal : the ties in a row at the end of the game
+    static func pending(after rounds: [[Int]]) -> Int {
+        var total = 0
+        for round in rounds.reversed() {
+            guard let points = tiedPoints(of: round) else { break }
+            total += points
+        }
+        return total
+    }
+}
+
 // MARK: - Tarot
 // French federation scoring (FFT), without chelem
 

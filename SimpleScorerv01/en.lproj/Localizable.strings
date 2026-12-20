@@ -14,6 +14,7 @@
 "%@ needs %@ : scores are entered freely." = "%@ needs %@ : scores are entered freely.";
 "%@ plays alone?" = "%@ plays alone?";
 "%@ wins with %ld points!" = "%@ wins with %ld points!";
+"%ld points in play" = "%ld points in play";
 "%ld to go" = "%ld to go";
 "%ld–%ld players" = "%ld–%ld players";
 "2 or 4 players" = "2 or 4 players";
@@ -61,6 +62,8 @@
 "Darts" = "Darts";
 "Darts 301" = "Darts 301";
 "Darts 501" = "Darts 501";
+"Deal lost" = "Deal lost";
+"Deal made" = "Deal made";
 "Defense" = "Defense";
 "Defense card points" = "Defense card points";
 "Delete" = "Delete";
@@ -164,8 +167,10 @@
 "The points are added up. The game ends at the target, the highest score wins." = "The points are added up. The game ends at the target, the highest score wins.";
 "The points are added up. The game ends at the target, the lowest score wins." = "The points are added up. The game ends at the target, the lowest score wins.";
 "The same from 301 : a shorter game." = "The same from 301 : a shorter game.";
+"The taker has to make more than the defense, belote included : each team then scores its points. Otherwise the defense scores 162. Capot : 252. Belote +20, always kept by its holder. A tie : the defense scores its points, those of the taker go to the winner of the next deal." = "The taker has to make more than the defense, belote included : each team then scores its points. Otherwise the defense scores 162. Capot : 252. Belote +20, always kept by its holder. A tie : the defense scores its points, those of the taker go to the winner of the next deal.";
 "There are %ld players : the scores of %@ can't be counted." = "There are %ld players : the scores of %@ can't be counted.";
 "Throwing" = "Throwing";
+"Tie" = "Tie";
 "Today · %@" = "Today · %@";
 "Triple" = "Triple";
 "Triple poignée" = "Triple poignée";

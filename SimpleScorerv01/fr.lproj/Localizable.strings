@@ -12,6 +12,7 @@
 "%@ needs %@ : scores are entered freely." = "%@ se joue à %@ : les scores sont saisis librement.";
 "%@ plays alone?" = "%@ joue seul ?";
 "%@ wins with %ld points!" = "%@ gagne avec %ld points !";
+"%ld points in play" = "%ld points en jeu";
 "%ld to go" = "encore %ld";
 "%ld–%ld players" = "%ld à %ld joueurs";
 "2 or 4 players" = "2 ou 4 joueurs";
@@ -59,6 +60,8 @@
 "Darts" = "Fléchettes";
 "Darts 301" = "Fléchettes 301";
 "Darts 501" = "Fléchettes 501";
+"Deal lost" = "Dedans";
+"Deal made" = "Donne réussie";
 "Defense" = "Défense";
 "Defense card points" = "Points de la défense";
 "Delete" = "Supprimer";
@@ -162,8 +165,10 @@
 "The points are added up. The game ends at the target, the highest score wins." = "Les points s'additionnent. La partie s'arrête à l'objectif, le score le plus haut gagne.";
 "The points are added up. The game ends at the target, the lowest score wins." = "Les points s'additionnent. La partie s'arrête à l'objectif, le score le plus bas gagne.";
 "The same from 301 : a shorter game." = "Pareil en partant de 301 : une partie plus courte.";
+"The taker has to make more than the defense, belote included : each team then scores its points. Otherwise the defense scores 162. Capot : 252. Belote +20, always kept by its holder. A tie : the defense scores its points, those of the taker go to the winner of the next deal." = "Le preneur doit faire plus que la défense, belote comprise : chaque équipe marque alors ses points. Sinon, la défense marque 162. Capot : 252. Belote +20, toujours gardée par l'équipe qui la détient. En cas de litige, la défense marque ses points, ceux du preneur vont au gagnant de la donne suivante.";
 "There are %ld players : the scores of %@ can't be counted." = "Il y a %ld joueurs : les scores de %@ ne peuvent pas être comptés.";
 "Throwing" = "Au lancer";
+"Tie" = "Litige";
 "Today · %@" = "Aujourd'hui · %@";
 "Triple" = "Triple";
 "Triple poignée" = "Triple poignée";

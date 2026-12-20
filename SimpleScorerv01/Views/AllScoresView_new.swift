@@ -77,7 +77,7 @@ struct AllScoresView_new: View {
     
     // One column per player, Coinche with 4 players : one per team, its first player holds the scores
     var columns: [[Int]] {
-        game.coincheTeams ?? game.playerScores.indices.map { [$0] }
+        game.partnerTeams ?? game.playerScores.indices.map { [$0] }
     }
     
     // Cells and totals ask for the keypad through this : the warnings come first (Mölkky, round not complete)

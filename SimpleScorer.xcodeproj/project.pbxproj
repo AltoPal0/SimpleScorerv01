@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0B86E501EBE609771F3139D7 /* GameTestCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC7A20CCC6CAD73B843AE489 /* GameTestCase.swift */; };
 		18ED0AC794191FBFEB3A51F5 /* GameOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BEF257C391AD56DAFFD01AC /* GameOptions.swift */; };
 		2466BB6182945E2352E086F8 /* GameEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E976A95878E8254DFF87FF2F /* GameEntryView.swift */; };
 		27B5EC2F3544DDBC6A8B1AC2 /* TeamCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86D7FEA28B0C6480A64F8012 /* TeamCardView.swift */; };
@@ -19,8 +20,13 @@
 		6F6E380DCBCC3DF4221E61ED /* CardLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5226305D8DC2236578A88643 /* CardLayout.swift */; };
 		7EE4E6DE9FEC64EFFD507330 /* MolkkyPadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B1A82C89664921FB888DC23 /* MolkkyPadView.swift */; };
 		81E9832E75CBC0E4AD6D4FED /* GameSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0409596E9FE86A86506BCBB /* GameSnapshot.swift */; };
+		95E947250ADAFCDA8B4A1719 /* TarotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85E399990B2130B0CFBAD086 /* TarotTests.swift */; };
+		974546000B650D79474DB9C5 /* DartsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47D0BBFA61D1AD87FBC8935E /* DartsTests.swift */; };
+		99B1DFFCC2BFFA1742A3E220 /* PointsGamesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89EF7D9AA29A48D4FFB977E0 /* PointsGamesTests.swift */; };
+		9EC496673C481A67BE08981C /* TeamGamesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 786D71BB66BEE97FA62F7FC2 /* TeamGamesTests.swift */; };
 		A1B2C3D4E5F60718293A4B5D /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A4B5C /* PrivacyInfo.xcprivacy */; };
 		AC5C1FE2A223F5E5A4753765 /* TarotRoundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3978E48DE0DE4E3E14C429F /* TarotRoundView.swift */; };
+		B3107E0000000000000000A1 /* BeloteRoundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3107E0000000000000000A2 /* BeloteRoundView.swift */; };
 		C1A5E77B20B44E8F9D3A6E01 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1A5E77B20B44E8F9D3A6E02 /* AppSettings.swift */; };
 		C1A5E77B20B44E8F9D3A6E03 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1A5E77B20B44E8F9D3A6E04 /* SettingsView.swift */; };
 		C1A5E77B20B44E8F9D3A6E05 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = C1A5E77B20B44E8F9D3A6E06 /* Localizable.strings */; };
@@ -35,6 +41,7 @@
 		D7A42389297A8FCF000398EB /* ReorderableForEach.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7A42388297A8FCF000398EB /* ReorderableForEach.swift */; };
 		D7A8F3422928DE2700E95110 /* NameEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7A8F3412928DE2700E95110 /* NameEntryView.swift */; };
 		D7AE4FF328FF14B700678E10 /* ScoreCorrectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7AE4FF228FF14B700678E10 /* ScoreCorrectionView.swift */; };
+		D7B34102BB6AF90E9ECE4911 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EAE4148867CF6913BC00FDB5 /* Foundation.framework */; };
 		D7F35C3328C88FFF0007223D /* ScoreCardsGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7F35C3228C88FFF0007223D /* ScoreCardsGridView.swift */; };
 		D7F35C3728C8DF830007223D /* BottomButtonsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7F35C3628C8DF830007223D /* BottomButtonsView.swift */; };
 		D7FE41992990157900D680E8 /* EditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7FE41982990157900D680E8 /* EditView.swift */; };
@@ -59,24 +66,43 @@
 		F4D6583E458D829E13DA582C /* ShareCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC2C13396BF6F16282B0D473 /* ShareCardView.swift */; };
 		F6653F2E7FE830A5A8704766 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B04DCFBEBA5F54E311E79E8 /* AppConfig.swift */; };
 		FA9F8ECE8F2C4456FED5DAC1 /* RoundEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86D1341E925F4D54A3826E9A /* RoundEntryView.swift */; };
+		FCB0BAF46ECC4DF3B21093D6 /* RoundsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CB59503CF1A975DF60FA2F5 /* RoundsTests.swift */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D5FD76FA87A9BC30E1A82142 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E887518C241F99DB0091853F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E8875193241F99DB0091853F;
+			remoteInfo = SimpleScorer;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		08A967C17733121B1E457908 /* SimpleScorerv01.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SimpleScorerv01.entitlements; sourceTree = "<group>"; };
 		0B04DCFBEBA5F54E311E79E8 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
 		0B1A82C89664921FB888DC23 /* MolkkyPadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MolkkyPadView.swift; sourceTree = "<group>"; };
+		0CB59503CF1A975DF60FA2F5 /* RoundsTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RoundsTests.swift; sourceTree = "<group>"; };
 		1AC12CA7465D29EAB3F45D84 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
 		1BDFEE6396FCDA1037E40E39 /* GameRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRecord.swift; sourceTree = "<group>"; };
 		24BCE3C414414EA26F3B0FFA /* CoincheRoundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoincheRoundView.swift; sourceTree = "<group>"; };
+		2F8AC3430312BCAB6D0A0F00 /* SimpleScorerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SimpleScorerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		47D0BBFA61D1AD87FBC8935E /* DartsTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DartsTests.swift; sourceTree = "<group>"; };
 		5226305D8DC2236578A88643 /* CardLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardLayout.swift; sourceTree = "<group>"; };
 		5BEF257C391AD56DAFFD01AC /* GameOptions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameOptions.swift; sourceTree = "<group>"; };
 		60340C3B4B5B4C5AD6E6E84A /* GameRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRules.swift; sourceTree = "<group>"; };
 		74AFB240BD37054D39B79C6B /* GameScoring.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScoring.swift; sourceTree = "<group>"; };
+		786D71BB66BEE97FA62F7FC2 /* TeamGamesTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TeamGamesTests.swift; sourceTree = "<group>"; };
+		85E399990B2130B0CFBAD086 /* TarotTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TarotTests.swift; sourceTree = "<group>"; };
 		86D1341E925F4D54A3826E9A /* RoundEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoundEntryView.swift; sourceTree = "<group>"; };
 		86D7FEA28B0C6480A64F8012 /* TeamCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeamCardView.swift; sourceTree = "<group>"; };
+		89EF7D9AA29A48D4FFB977E0 /* PointsGamesTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PointsGamesTests.swift; sourceTree = "<group>"; };
 		A02E4ED99C639E82FE72BA8B /* RecentGames.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentGames.swift; sourceTree = "<group>"; };
 		A1B2C3D4E5F60718293A4B5C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		A45D3B961034AEC27F5EBC4A /* GameHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameHeaderView.swift; sourceTree = "<group>"; };
+		B3107E0000000000000000A2 /* BeloteRoundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeloteRoundView.swift; sourceTree = "<group>"; };
+		BC7A20CCC6CAD73B843AE489 /* GameTestCase.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GameTestCase.swift; sourceTree = "<group>"; };
 		C0409596E9FE86A86506BCBB /* GameSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSnapshot.swift; sourceTree = "<group>"; };
 		C1A5E77B20B44E8F9D3A6E02 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
 		C1A5E77B20B44E8F9D3A6E04 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
@@ -119,11 +145,20 @@
 		E8B42DA42456DFBB001AE7C2 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
 		E8F648372464014E00F59B7C /* GameSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSetupView.swift; sourceTree = "<group>"; };
 		E976A95878E8254DFF87FF2F /* GameEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameEntryView.swift; sourceTree = "<group>"; };
+		EAE4148867CF6913BC00FDB5 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		EC2C13396BF6F16282B0D473 /* ShareCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareCardView.swift; sourceTree = "<group>"; };
 		F3978E48DE0DE4E3E14C429F /* TarotRoundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TarotRoundView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		3B93E2FFEB3585E2EAA723CC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7B34102BB6AF90E9ECE4911 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E8875191241F99DB0091853F /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -134,6 +169,36 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		1955E4802836311F86874A22 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				EAE4148867CF6913BC00FDB5 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		2AC0AF92D48A227E412CE72F /* SimpleScorerTests */ = {
+			isa = PBXGroup;
+			children = (
+				47D0BBFA61D1AD87FBC8935E /* DartsTests.swift */,
+				BC7A20CCC6CAD73B843AE489 /* GameTestCase.swift */,
+				89EF7D9AA29A48D4FFB977E0 /* PointsGamesTests.swift */,
+				0CB59503CF1A975DF60FA2F5 /* RoundsTests.swift */,
+				85E399990B2130B0CFBAD086 /* TarotTests.swift */,
+				786D71BB66BEE97FA62F7FC2 /* TeamGamesTests.swift */,
+			);
+			name = SimpleScorerTests;
+			path = SimpleScorerTests;
+			sourceTree = "<group>";
+		};
+		67A19F019B71F6DD6289B72E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1955E4802836311F86874A22 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		D7C03BAD246EE9D50006FB9F /* Tools */ = {
 			isa = PBXGroup;
 			children = (
@@ -154,6 +219,8 @@
 				E8B42DA42456DFBB001AE7C2 /* Constants.swift */,
 				E8875196241F99DB0091853F /* SimpleScorerv01 */,
 				E8875195241F99DB0091853F /* Products */,
+				67A19F019B71F6DD6289B72E /* Frameworks */,
+				2AC0AF92D48A227E412CE72F /* SimpleScorerTests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -161,6 +228,7 @@
 			isa = PBXGroup;
 			children = (
 				E8875194241F99DB0091853F /* SimpleScorer.app */,
+				2F8AC3430312BCAB6D0A0F00 /* SimpleScorerTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -232,6 +300,7 @@
 				0B1A82C89664921FB888DC23 /* MolkkyPadView.swift */,
 				F3978E48DE0DE4E3E14C429F /* TarotRoundView.swift */,
 				24BCE3C414414EA26F3B0FFA /* CoincheRoundView.swift */,
+				B3107E0000000000000000A2 /* BeloteRoundView.swift */,
 				86D1341E925F4D54A3826E9A /* RoundEntryView.swift */,
 				E976A95878E8254DFF87FF2F /* GameEntryView.swift */,
 				D72849FA28EC999900D564CE /* AllScoresView_new.swift */,
@@ -270,6 +339,24 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		A29853E49EC2EBA4A4AAA2D2 /* SimpleScorerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B6295715F4AE66AF76CC3946 /* Build configuration list for PBXNativeTarget "SimpleScorerTests" */;
+			buildPhases = (
+				DC7C54288CE096C7E75E397D /* Sources */,
+				3B93E2FFEB3585E2EAA723CC /* Frameworks */,
+				CF6ADF54C4291EFF99B35102 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B434134E650CD5918B72E8D6 /* PBXTargetDependency */,
+			);
+			name = SimpleScorerTests;
+			productName = SimpleScorerTests;
+			productReference = 2F8AC3430312BCAB6D0A0F00 /* SimpleScorerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		E8875193241F99DB0091853F /* SimpleScorer */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = E88751A8241F99DC0091853F /* Build configuration list for PBXNativeTarget "SimpleScorer" */;
@@ -318,11 +405,19 @@
 			projectRoot = "";
 			targets = (
 				E8875193241F99DB0091853F /* SimpleScorer */,
+				A29853E49EC2EBA4A4AAA2D2 /* SimpleScorerTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		CF6ADF54C4291EFF99B35102 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E8875192241F99DB0091853F /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -339,6 +434,19 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		DC7C54288CE096C7E75E397D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				974546000B650D79474DB9C5 /* DartsTests.swift in Sources */,
+				0B86E501EBE609771F3139D7 /* GameTestCase.swift in Sources */,
+				99B1DFFCC2BFFA1742A3E220 /* PointsGamesTests.swift in Sources */,
+				FCB0BAF46ECC4DF3B21093D6 /* RoundsTests.swift in Sources */,
+				95E947250ADAFCDA8B4A1719 /* TarotTests.swift in Sources */,
+				9EC496673C481A67BE08981C /* TeamGamesTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E8875190241F99DB0091853F /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -360,6 +468,7 @@
 				7EE4E6DE9FEC64EFFD507330 /* MolkkyPadView.swift in Sources */,
 				AC5C1FE2A223F5E5A4753765 /* TarotRoundView.swift in Sources */,
 				3F80C410DF108355C99AF506 /* CoincheRoundView.swift in Sources */,
+				B3107E0000000000000000A1 /* BeloteRoundView.swift in Sources */,
 				FA9F8ECE8F2C4456FED5DAC1 /* RoundEntryView.swift in Sources */,
 				D3EE16AB8FCA5B63C60A23F1 /* GameScoring.swift in Sources */,
 				2466BB6182945E2352E086F8 /* GameEntryView.swift in Sources */,
@@ -394,6 +503,15 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		B434134E650CD5918B72E8D6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SimpleScorer;
+			target = E8875193241F99DB0091853F /* SimpleScorer */;
+			targetProxy = D5FD76FA87A9BC30E1A82142 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin PBXVariantGroup section */
 		C1A5E77B20B44E8F9D3A6E06 /* Localizable.strings */ = {
 			isa = PBXVariantGroup;
@@ -426,6 +544,43 @@
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
+		506F0C66F03EDA4B0CC06A7F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 3CP7Y3H8F6;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.StephDev.Score2000.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SimpleScorer.app/SimpleScorer";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		70AB124C4E8665A92B719791 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 3CP7Y3H8F6;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.StephDev.Score2000.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SimpleScorer.app/SimpleScorer";
+			};
+			name = Debug;
+		};
 		E88751A6241F99DC0091853F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -549,7 +704,7 @@
 				CODE_SIGN_ENTITLEMENTS = SimpleScorerv01/SimpleScorerv01.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 10;
+				CURRENT_PROJECT_VERSION = 11;
 				DEVELOPMENT_ASSET_PATHS = "\"SimpleScorerv01/Preview Content\"";
 				DEVELOPMENT_TEAM = 3CP7Y3H8F6;
 				ENABLE_PREVIEWS = YES;
@@ -561,7 +716,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 2.1;
+				MARKETING_VERSION = 2.2;
 				PRODUCT_BUNDLE_IDENTIFIER = com.StephDev.Score2000;
 				PRODUCT_NAME = SimpleScorer;
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -577,7 +732,7 @@
 				CODE_SIGN_ENTITLEMENTS = SimpleScorerv01/SimpleScorerv01.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 10;
+				CURRENT_PROJECT_VERSION = 11;
 				DEVELOPMENT_ASSET_PATHS = "\"SimpleScorerv01/Preview Content\"";
 				DEVELOPMENT_TEAM = 3CP7Y3H8F6;
 				ENABLE_PREVIEWS = YES;
@@ -589,7 +744,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 2.1;
+				MARKETING_VERSION = 2.2;
 				PRODUCT_BUNDLE_IDENTIFIER = com.StephDev.Score2000;
 				PRODUCT_NAME = SimpleScorer;
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -601,6 +756,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		B6295715F4AE66AF76CC3946 /* Build configuration list for PBXNativeTarget "SimpleScorerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				506F0C66F03EDA4B0CC06A7F /* Release */,
+				70AB124C4E8665A92B719791 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		E887518F241F99DB0091853F /* Build configuration list for PBXProject "SimpleScorer" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

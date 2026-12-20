@@ -12,6 +12,7 @@
 "%@ needs %@ : scores are entered freely." = "%@ se juega con %@ : los puntos se anotan libremente.";
 "%@ plays alone?" = "¿%@ juega solo?";
 "%@ wins with %ld points!" = "¡%@ gana con %ld puntos!";
+"%ld points in play" = "%ld puntos en juego";
 "%ld to go" = "faltan %ld";
 "%ld–%ld players" = "%ld a %ld jugadores";
 "2 or 4 players" = "2 o 4 jugadores";
@@ -59,6 +60,8 @@
 "Darts" = "Dardos";
 "Darts 301" = "Dardos 301";
 "Darts 501" = "Dardos 501";
+"Deal lost" = "Mano perdida";
+"Deal made" = "Mano ganada";
 "Defense" = "Defensa";
 "Defense card points" = "Puntos de la defensa";
 "Delete" = "Eliminar";
@@ -162,8 +165,10 @@
 "The points are added up. The game ends at the target, the highest score wins." = "Los puntos se suman. La partida termina al llegar al objetivo, gana la puntuación más alta.";
 "The points are added up. The game ends at the target, the lowest score wins." = "Los puntos se suman. La partida termina al llegar al objetivo, gana la puntuación más baja.";
 "The same from 301 : a shorter game." = "Lo mismo desde 301 : una partida más corta.";
+"The taker has to make more than the defense, belote included : each team then scores its points. Otherwise the defense scores 162. Capot : 252. Belote +20, always kept by its holder. A tie : the defense scores its points, those of the taker go to the winner of the next deal." = "El equipo que toma debe hacer más que la defensa, belote incluida : cada equipo suma entonces sus puntos. Si no, la defensa suma 162. Capot : 252. Belote +20, siempre para el equipo que la tiene. En caso de empate, la defensa suma sus puntos y los del equipo que toma van al ganador de la mano siguiente.";
 "There are %ld players : the scores of %@ can't be counted." = "Hay %ld jugadores : los puntos de %@ no se pueden calcular.";
 "Throwing" = "Lanza";
+"Tie" = "Empate";
 "Today · %@" = "Hoy · %@";
 "Triple" = "Triple";
 "Triple poignée" = "Triple poignée";

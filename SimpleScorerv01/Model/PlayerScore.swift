@@ -8,6 +8,8 @@
 
 import Foundation
 
+// Equal only with the same player AND the same points : SwiftUI compares the cards with ==, and equal ids
+// alone left the card of a Coinche team on the score of its first deal. Compare the ids to find a player
 struct PlayerScore: Identifiable, Equatable {
     
     var id = UUID()
@@ -41,10 +43,6 @@ struct PlayerScore: Identifiable, Equatable {
     
     mutating func resetScore () {
         pointsList = []
-    }
-    
-    static func ==(lhs: PlayerScore, rhs: PlayerScore) -> Bool {
-        return lhs.id == rhs.id
     }
     
 }

@@ -13,6 +13,7 @@ enum GameKind {
     universal ,
     molkky ,
     coinche ,
+    belote ,
     tarot ,
     scrabble ,
     uno ,
@@ -20,6 +21,11 @@ enum GameKind {
     gangOfFour ,
     cabo ,
     darts
+
+    // Two teams scoring together : 2 players, or 4 players as partners
+    var hasTeams: Bool {
+        self == .coinche || self == .belote
+    }
 }
 
 // The darts games most played, picked once Darts is chosen
@@ -84,15 +90,15 @@ struct GameRules: Identifiable, Hashable {
 
     // Points of a whole round are entered at once for all the players (deal, mène)
     var entersRounds: Bool {
-        [.coinche, .tarot].contains(kind) || darts == .cricket
+        kind.hasTeams || kind == .tarot || darts == .cricket
     }
 
     func supports(playerCount: Int) -> Bool {
-        playerCounts.contains(playerCount) && (kind != .coinche || playerCount == 2 || playerCount == 4)
+        playerCounts.contains(playerCount) && (!kind.hasTeams || playerCount == 2 || playerCount == 4)
     }
 
     var playerCountHint: String {
-        kind == .coinche ? L("2 or 4 players") : L("%ld–%ld players", playerCounts.lowerBound, playerCounts.upperBound)
+        kind.hasTeams ? L("2 or 4 players") : L("%ld–%ld players", playerCounts.lowerBound, playerCounts.upperBound)
     }
 
     func total(of points: [Int]) -> Int {
@@ -131,6 +137,7 @@ enum GameLibrary {
     static let games: [GameRules] = [
         GameRules(id: "molkky", name: "Mölkky", aliases: ["Molky", "Molkky"], kind: .molkky, roundsInSync: false, target: Molkky.target),
         GameRules(id: "coinche", name: "Coinche", aliases: ["Belote coinchée", "Contrée"], kind: .coinche, target: Coinche.target, playerCounts: 2...4),
+        GameRules(id: "belote", name: "Belote", aliases: ["Belote classique", "Belote simple"], kind: .belote, target: Belote.target, playerCounts: 2...4),
         GameRules(id: "tarot", name: "Tarot", kind: .tarot, playerCounts: 3...5),
         GameRules(id: "scrabble", name: "Scrabble", kind: .scrabble, playerCounts: 2...4),
         GameRules(id: "uno", name: "Uno", kind: .uno, target: 500, playerCounts: 2...10),

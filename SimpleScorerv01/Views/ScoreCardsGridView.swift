@@ -65,7 +65,7 @@ struct ScoreCardsGridView: View {
     
     // Coinche with 4 players, after the first deal : one card per team
     var teams: [[PlayerScore]]? {
-        guard let teams = game.coincheTeams, game.maxNbrOfRounds > 0 else { return nil }
+        guard let teams = game.partnerTeams, game.maxNbrOfRounds > 0 else { return nil }
         let sorted = teams.map { $0.map { game.playerScores[$0] } }
         switch orderedBy {
         case .scoreUp: return sorted.sorted { game.total(for: $0[0]) > game.total(for: $1[0]) }
@@ -89,7 +89,7 @@ struct ScoreCardsGridView: View {
     
     // Coinche before the first deal : a line between the 2nd and the 3rd player, the two teams
     func endsFirstTeam(_ playerScore: PlayerScore) -> Bool {
-        game.coincheTeams != nil && orderedBy == .players && game.indexOf(player: playerScore.player) == 1
+        game.partnerTeams != nil && orderedBy == .players && game.indexOf(player: playerScore.player) == 1
     }
     
     // Same fonts on every card : the name and the total share what is left once the avatar and the paddings have their room
@@ -107,10 +107,13 @@ struct ScoreCardsGridView: View {
     var showsHeader: Bool { game.rules != nil && !displayInfo.watchesLive }
     var headerHeight: CGFloat { showsHeader ? GameHeaderView.height : 0 }
     
-    // Shanghai : the number to aim at. Gang of Four : the direction of play, changing every round
+    // Belote : the points of a tie, for the next deal. Shanghai : the number to aim at. Gang of Four : the direction of play, changing every round
     var gameInfo: Label<Text, Image>? {
         if let number = game.shanghaiNumber {
             return Label(L("Aim at %ld", number), systemImage: "scope")
+        }
+        if game.belotePending > 0 {
+            return Label(L("%ld points in play", game.belotePending), systemImage: "equal.circle")
         }
         if game.activeKind == .gangOfFour {
             let clockwise = GangOfFour.isClockwise(round: game.currentMaxNumberOfRounds())

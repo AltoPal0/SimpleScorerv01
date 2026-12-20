@@ -41,7 +41,7 @@ struct CoincheRoundView: View {
     var points : [UUID : Int] {
         var points = [UUID : Int]()
         for playerScore in game.playerScores {
-            points[playerScore.player.id] = teamScores[game.coincheTeam(of: playerScore)]
+            points[playerScore.player.id] = teamScores[game.team(of: playerScore)]
         }
         return points
     }
@@ -54,7 +54,7 @@ struct CoincheRoundView: View {
     var body: some View {
         RoundEntryLayout(title: "Coinche") {
             RoundSection(title: L("Taking team")) {
-                ChoiceChips(items: [0, 1], selection: $deal.takerTeam, minimumWidth: 150) { game.coincheTeamName($0) }
+                ChoiceChips(items: [0, 1], selection: $deal.takerTeam, minimumWidth: 150) { game.teamName($0) }
             }
 
             RoundSection(title: L("Contract")) {
@@ -70,7 +70,7 @@ struct CoincheRoundView: View {
                 }
             }
 
-            RoundSection(title: L("Points of %@", game.coincheTeamName(deal.takerTeam))) {
+            RoundSection(title: L("Points of %@", game.teamName(deal.takerTeam))) {
                 PointsKeypadEntry(text: pointsText,
                                   caption: pointsEntered && !deal.takerIsCapot ? L("defense %ld", 162 - deal.takerPoints) : nil,
                                   maximum: 162,
@@ -88,7 +88,7 @@ struct CoincheRoundView: View {
             
             if game.options.coincheBelote {
                 RoundSection(title: L("Belote · Rebelote")) {
-                    ChoiceChips(items: [-1, 0, 1], selection: $belote, minimumWidth: 100) { $0 < 0 ? "—" : game.coincheTeamName($0) }
+                    ChoiceChips(items: [-1, 0, 1], selection: $belote, minimumWidth: 100) { $0 < 0 ? "—" : game.teamName($0) }
                 }
             }
         } preview: {
@@ -101,7 +101,7 @@ struct CoincheRoundView: View {
         }
         .onAppear {
             if let playerScore = game.playerScores.first(where: { $0.player.id == playerID }) {
-                deal.takerTeam = game.coincheTeam(of: playerScore)
+                deal.takerTeam = game.team(of: playerScore)
             }
         }
     }

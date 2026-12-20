@@ -51,6 +51,7 @@ struct GameOptions: Codable, Equatable {
     static func targets(for kind: GameKind) -> [Int] {
         switch kind {
         case .coinche: return [1000, 1500, 2000]
+        case .belote: return [501, 1000]
         case .uno: return [250, 500]
         case .petanque: return [11, 13, 15]
         default: return []
@@ -59,7 +60,7 @@ struct GameOptions: Codable, Equatable {
 
     // The players can also type their own target
     static func allowsCustomTarget(_ kind: GameKind) -> Bool {
-        kind == .coinche || kind == .uno
+        kind.hasTeams || kind == .uno
     }
 
     // Uno played in a number of rounds : the one offered first

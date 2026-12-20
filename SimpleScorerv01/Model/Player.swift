@@ -9,7 +9,7 @@
 import SwiftUI
 import Combine
 
-struct Player: Identifiable {
+struct Player: Identifiable, Equatable {
     
     var id = UUID()
     var name : String

@@ -283,25 +283,33 @@ class Game : ObservableObject {
             .max { total(for: $0) < total(for: $1) }
     }
 
-    // Coinche : 2 players are 2 teams, 4 players make 2 teams of partners
-    func coincheTeam(of playerScore : PlayerScore) -> Int {
+    // Coinche and Belote : 2 players are 2 teams, 4 players make 2 teams of partners
+    func team(of playerScore : PlayerScore) -> Int {
         return Coinche.team(ofPlayerAt: indexOf(player: playerScore.player) ?? 0, playerCount: playerScores.count)
     }
 
-    // Coinche with 4 players : the two teams, as indices of their players. nil for any other game
-    var coincheTeams : [[Int]]? {
-        guard activeKind == .coinche && playerScores.count == 4 else { return nil }
+    // Coinche and Belote with 4 players : the two teams, as indices of their players. nil for any other game
+    var partnerTeams : [[Int]]? {
+        guard activeKind.hasTeams && playerScores.count == 4 else { return nil }
         return [[0, 1], [2, 3]]
+    }
+
+    // Belote : the points of the tied deals just played, for the winner of the next one
+    var belotePending : Int {
+        guard activeKind == .belote, let first = playerScores.first, let last = playerScores.last else { return 0 }
+        // The first and the last players are never partners
+        let rounds = zip(first.pointsList, last.pointsList).map { [$0.score, $1.score] }
+        return Belote.pending(after: rounds)
     }
 
     // The player and the partner sharing the score, or the player alone
     func teamIndices(of index : Int) -> [Int] {
-        coincheTeams?.first { $0.contains(index) } ?? [index]
+        partnerTeams?.first { $0.contains(index) } ?? [index]
     }
 
-    func coincheTeamName(_ team : Int) -> String {
+    func teamName(_ team : Int) -> String {
         return playerScores
-            .filter { coincheTeam(of: $0) == team }
+            .filter { self.team(of: $0) == team }
             .map { $0.player.initials.isEmpty ? $0.player.name : $0.player.initials }
             .joined(separator: " & ")
     }
@@ -702,9 +710,11 @@ class Game : ObservableObject {
 //        self.maxNbrOfRounds = self.currentMaxNumberOfRounds()
     }
     
-    // Coinche : partners share their score, a correction goes to both
+    // Games entered a whole round at once (Coinche, Belote, Tarot, Cricket) : the round goes for everyone,
+    // otherwise the next rounds of this player shift and no longer face those of the others
     func deletePointsFor(player : Player, round : Int) {
-        for index in self.teamIndices(of: self.indexOf(player: player)!)
+        let indices = self.entersRounds ? Array(self.playerScores.indices) : [self.indexOf(player: player)!]
+        for index in indices
             where self.playerScores[index].pointsList.indices.contains(round) {
             
             self.playerScores[index].pointsList.remove(at: round)
@@ -723,6 +733,7 @@ class Game : ObservableObject {
         self.recordHistory()
     }
     
+    // Coinche and Belote : partners share their score, a correction goes to both
     func modifyPointsFor(player : Player, round : Int, points : Int) {
         for index in self.teamIndices(of: self.indexOf(player: player)!)
             where self.playerScores[index].indexFor(round: round) != nil {

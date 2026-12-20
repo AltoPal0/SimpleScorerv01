@@ -27,6 +27,8 @@ struct RoundEntryView: View {
                 TarotRoundView(takerID: displayInfo.roundEntryPreselects ? playerID : nil, onConfirm: confirm)
             case .coinche:
                 CoincheRoundView(playerID: playerID, onConfirm: confirm)
+            case .belote:
+                BeloteRoundView(playerID: playerID, onConfirm: confirm)
             case .darts:
                 // From the New round button : the next player in turn
                 CricketRoundView(throwerID: displayInfo.roundEntryPreselects ? playerID : game.cricketNextThrower ?? playerID) { points, marks in

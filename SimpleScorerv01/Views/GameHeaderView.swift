@@ -156,6 +156,8 @@ struct GameOptionsView: View {
             rules += " " + (options.coincheDefenseScores ? L("The defense scores its card points.") : L("Only the taking team scores."))
             rules += " " + (options.coincheBelote ? L("Belote +20 to its holder.") : L("Belote is not counted."))
             return rules + " " + L("With 4 players, 1st & 2nd play against 3rd & 4th.")
+        case .belote:
+            return L("The taker has to make more than the defense, belote included : each team then scores its points. Otherwise the defense scores 162. Capot : 252. Belote +20, always kept by its holder. A tie : the defense scores its points, those of the taker go to the winner of the next deal.") + " " + L("With 4 players, 1st & 2nd play against 3rd & 4th.")
         case .tarot:
             let petit = game.options.tarotPetitDefense ? L("Petit au bout ±10 × contract, for the attack or the defense") : L("Petit au bout +10 × contract, for the attack only")
             return L("French federation scoring : 25 + difference, times the contract (×1, ×2, ×4, ×6). %@. Poignée 20 / 30 / 40 to the winning side. Chelem not counted.", petit)
