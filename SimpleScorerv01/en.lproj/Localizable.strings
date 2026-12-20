@@ -202,3 +202,6 @@
 "Round %ld isn't complete" = "Round %ld isn't complete";
 "%@ already scored in this round. Still to enter : %@. Fill them with 0 and go on to the next round?" = "%@ already scored in this round. Still to enter : %@. Fill them with 0 and go on to the next round?";
 "Fill with 0" = "Fill with 0";
+"Update" = "Update";
+"Version %@ is available" = "Version %@ is available";
+"You can also update later, from the settings." = "You can also update later, from the settings.";

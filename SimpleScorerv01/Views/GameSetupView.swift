@@ -19,6 +19,9 @@ struct GameSetupView: View {
     @State private var showingActionSheet = false
     @State private var showSettings = false
     
+    @ObservedObject var updates = UpdateChecker.shared
+    @Environment(\.openURL) var openURL
+    
     let maxHeight = CGFloat(100)
     let maxWidth = CGFloat(300)
     
@@ -160,6 +163,27 @@ struct GameSetupView: View {
         }) {
             SettingsView()
         }
+        .alert(L("Version %@ is available", updates.versionToAnnounce ?? ""), isPresented: announcesUpdate) {
+            Button(L("Update")) {
+                updates.markAnnounced()
+                openURL(AppConfig.appStoreURL)
+            }
+            Button(L("Not now"), role: .cancel) {
+                updates.markAnnounced()
+            }
+        } message: {
+            Text(L("You can also update later, from the settings."))
+        }
+    }
+    
+    // Only on this screen, with nothing open over it : a game is never interrupted
+    var announcesUpdate: Binding<Bool> {
+        Binding(
+            get: {
+                self.updates.versionToAnnounce != nil && self.displayInfo.screenDisplayed == .gameSetup
+                    && !self.showSettings && !self.showingActionSheet
+            },
+            set: { _ in })
     }
     
     // Same game again or another one : changing the game also starts from 0

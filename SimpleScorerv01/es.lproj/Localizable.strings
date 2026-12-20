@@ -200,3 +200,6 @@
 "Round %ld isn't complete" = "La ronda %ld no está completa";
 "%@ already scored in this round. Still to enter : %@. Fill them with 0 and go on to the next round?" = "%@ ya puntuó en esta ronda. Falta por anotar : %@. ¿Completarlos con 0 y pasar a la ronda siguiente?";
 "Fill with 0" = "Completar con 0";
+"Update" = "Actualizar";
+"Version %@ is available" = "La versión %@ está disponible";
+"You can also update later, from the settings." = "También puedes actualizar más tarde, desde los ajustes.";

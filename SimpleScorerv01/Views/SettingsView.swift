@@ -14,6 +14,8 @@ struct SettingsView: View {
     @Environment(\.colorScheme) var colorScheme
     @Environment(\.dismiss) var dismiss
     @ObservedObject var settings = AppSettings.shared
+    @ObservedObject var updates = UpdateChecker.shared
+    @Environment(\.openURL) var openURL
     @State private var watchesLive = false
 
     var body: some View {
@@ -40,6 +42,14 @@ struct SettingsView: View {
 
                 ScrollView {
                     VStack(alignment: .leading, spacing: 24) {
+                        if let version = updates.availableVersion {
+                            RoundSection(title: L("Version %@ is available", version)) {
+                                ChoiceChip(label: L("Update"), isSelected: true, fullWidth: true) {
+                                    openURL(AppConfig.appStoreURL)
+                                }
+                            }
+                        }
+
                         RoundSection(title: L("Appearance")) {
                             ChoiceChips(items: AppSettings.Appearance.allCases, selection: $settings.appearance, columns: 3) {
                                 $0.label
